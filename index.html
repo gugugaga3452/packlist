@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<meta name="theme-color" content="#f4f6fa">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="出行清单">
+<title>出行清单</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="topline">
+      <h1 id="title">出行清单</h1>
+      <span id="conn" class="conn offline"><i></i><span>连接中</span></span>
+    </div>
+    <div class="members" id="members"></div>
+    <div class="prog">
+      <div class="bar"><i id="bar"></i></div>
+      <span id="progTxt">已装 0 / 0</span>
+    </div>
+  </header>
+
+  <main id="list"></main>
+
+  <footer>
+    <button id="addCat" class="ghost">＋ 新分类</button>
+    <button id="share" class="ghost">发链接给 TA</button>
+    <p class="hint">两个人在同一个链接里改，自动同步 · 点自己的名字再点一次可以改名</p>
+  </footer>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+<script src="mqtt-lite.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
